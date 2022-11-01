@@ -29,8 +29,8 @@ python rdt-analyze.py --mode metagene --type RNAup --data examples/data/data1.cs
 # plot metadata with all mRNAs or specific transcript list
 python rdt-plot.py --input metadata --output metagene.png --title "miRNA binding sites"
 ```
-### example
-<img src="https://github.com/RyanCCJ/RDT/blob/master/examples/fig/2-A.png" width=300 />
+- example  
+  <img src="https://github.com/RyanCCJ/RDT/blob/master/examples/fig/2-A.png" width=300 />
 
 ## Requirements
 - Python >= 3.6
