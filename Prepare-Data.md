@@ -1,3 +1,4 @@
+# Prepare Dataset
 RDT use datasets in specific formats, which depend on what "type" of analysis is chosen.  
 
 ## Analysis Type
@@ -62,3 +63,17 @@ G6 | F18A11.5a.1 | TTTCTACAACATGCCGTTCCTC | 342 | 363 | 342-363 | 3 | 0.750000
 - **input_id**: hybrid read index
 - **ref_id**: name of transcript
 - **input_seq**: sequence of transcript
+
+---
+
+# Prepare Transcript List
+RDT use transcript lists in specific formats, allow user to observe or compare different targets in the same dataset.
+The file of transcript list is a plain-text in the format as follows.
+
+```
+C24F3.5a.1
+C24F3.5b.1
+C03A7.8.1
+C03A7.14.1
+C03A7.14.2
+```
