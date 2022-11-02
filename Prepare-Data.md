@@ -1,4 +1,4 @@
-# RNA-seq Read Dataset
+# RNA-seq Dataset
 RDT use datasets in specific formats, which depend on what "type" of analysis is chosen.  
 
 ## Analysis Type
