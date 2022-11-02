@@ -44,7 +44,7 @@ transcript1 | regulator10165 | hybrid4966637 | 3 | 1146-1163 | 21ur-5585 | 2L52.
 
 regulator_name | rem_tran_target_pos | score | transcript_name | norm_rc | remain_len | RNAup_score
 -- | -- | -- | -- | -- | -- | --
-(type2) 21ur-1243 | 1176-1196 | 5.0 | 2L52.1a.1 | 1 | 21 | -18.65
+21ur-1243 | 1176-1196 | 5.0 | 2L52.1a.1 | 1 | 21 | -18.65
 21ur-15451 | 1626-1646 | 5.0 | 2L52.1a.1 | 1 | 21 | -14.24
 21ur-1689 | 983-1003 | 3.5 | 2L52.1a.1 | 1 | 21 | -15.87
 
