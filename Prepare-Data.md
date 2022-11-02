@@ -1,4 +1,4 @@
-# Prepare Dataset
+# RNA-seq Read Dataset
 RDT use datasets in specific formats, which depend on what "type" of analysis is chosen.  
 
 ## Analysis Type
@@ -66,7 +66,7 @@ G6 | F18A11.5a.1 | TTTCTACAACATGCCGTTCCTC | 342 | 363 | 342-363 | 3 | 0.750000
 
 ---
 
-# Prepare Transcript List
+# Transcript List
 RDT use transcript lists in specific formats, allow user to observe or compare different targets in the same dataset.
 The file of transcript list is a plain-text in the format as follows.
 
